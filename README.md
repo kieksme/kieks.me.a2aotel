@@ -277,3 +277,7 @@ Produktnamen, Pakete und Rollen stammen aus der Doku mit Stand 10. November 2026
 ## Lizenz
 
 MIT, siehe [LICENSE](LICENSE).
+
+## Homelab CI runners
+
+General CI jobs run in the `homelab-public` organization runner group. Public repositories never use `homelab-private`. Existing private deployment boundaries are preserved. A matching online runner must be available; otherwise jobs queue. Publishing jobs with provider-specific runner requirements are reviewed separately.
